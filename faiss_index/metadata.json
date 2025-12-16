@@ -1,0 +1,285 @@
+{
+  "dataset\\sample_01.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "colorful",
+      "bright"
+    ],
+    "caption": "a view of bryce ' s point, bryce ' s point, bryce ' s point, bryce ' s point, bryce ' s point, bryce ' bryce ' bryce ' bryce ' bryce ' bryce ' bryce ' bryce ' bryce ' bryce ' bryce",
+    "filename": "sample_01.jpg"
+  },
+  "dataset\\sample_02.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "landscape",
+      "sky",
+      "bright"
+    ],
+    "caption": "a view of the aegean sea at sunset",
+    "filename": "sample_02.jpg"
+  },
+  "dataset\\sample_03.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "landscape",
+      "nature",
+      "bright"
+    ],
+    "caption": "the sun shines through the trees in the forest",
+    "filename": "sample_03.jpg"
+  },
+  "dataset\\sample_04.jpg": {
+    "category": "objects",
+    "tags": [
+      "bright",
+      "architecture",
+      "bright"
+    ],
+    "caption": "a pug wrapped in a blanket sitting on the ground",
+    "filename": "sample_04.jpg"
+  },
+  "dataset\\sample_05.jpg": {
+    "category": "people",
+    "tags": [
+      "portrait",
+      "people",
+      "bright"
+    ],
+    "caption": "a woman in a white dress and sunglasses standing in a field",
+    "filename": "sample_05.jpg"
+  },
+  "dataset\\sample_06.jpg": {
+    "category": "people",
+    "tags": [
+      "portrait",
+      "people",
+      "bright"
+    ],
+    "caption": "a man standing in an airport looking out the window",
+    "filename": "sample_06.jpg"
+  },
+  "dataset\\sample_07.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "landscape",
+      "sky",
+      "bright"
+    ],
+    "caption": "a bird flying over the ocean at sunset",
+    "filename": "sample_07.jpg"
+  },
+  "dataset\\sample_08.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "landscape",
+      "sky",
+      "bright"
+    ],
+    "caption": "an image of a dream catcher in the sky",
+    "filename": "sample_08.jpg"
+  },
+  "dataset\\sample_09.jpg": {
+    "category": "objects",
+    "tags": [
+      "dark",
+      "bright"
+    ],
+    "caption": "an open book on a wooden table next to a plant",
+    "filename": "sample_09.jpg"
+  },
+  "dataset\\sample_10.jpg": {
+    "category": "abstract",
+    "tags": [
+      "colorful",
+      "indoor",
+      "bright"
+    ],
+    "caption": "a field of wheat on a sunny day canvas wall art print",
+    "filename": "sample_10.jpg"
+  },
+  "dataset\\sample_11.jpg": {
+    "category": "nature",
+    "tags": [
+      "architecture",
+      "bright"
+    ],
+    "caption": "a white desk with a laptop, phone and other items on it",
+    "filename": "sample_11.jpg"
+  },
+  "dataset\\sample_12.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "landscape",
+      "sky",
+      "bright"
+    ],
+    "caption": "a view of the mountains and clouds from the top of a mountain",
+    "filename": "sample_12.jpg"
+  },
+  "dataset\\sample_13.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "landscape",
+      "sky",
+      "bright"
+    ],
+    "caption": "a wooden dock in the middle of a lake at sunset",
+    "filename": "sample_13.jpg"
+  },
+  "dataset\\sample_14.jpg": {
+    "category": "people",
+    "tags": [
+      "portrait",
+      "people",
+      "bright"
+    ],
+    "caption": "a group of people walking on top of a sand dune",
+    "filename": "sample_14.jpg"
+  },
+  "dataset\\sample_15.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "landscape",
+      "water",
+      "bright"
+    ],
+    "caption": "a train track with the ocean in the background",
+    "filename": "sample_15.jpg"
+  },
+  "dataset\\sample_16.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "landscape",
+      "sky",
+      "dark"
+    ],
+    "caption": "the night sky with a star trail in the background",
+    "filename": "sample_16.jpg"
+  },
+  "dataset\\sample_17.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "landscape",
+      "water",
+      "bright"
+    ],
+    "caption": "a beach with waves crashing on the sand",
+    "filename": "sample_17.jpg"
+  },
+  "dataset\\sample_18.jpg": {
+    "category": "people",
+    "tags": [
+      "colorful",
+      "bright"
+    ],
+    "caption": "a desk with a computer, keyboard and other office supplies",
+    "filename": "sample_18.jpg"
+  },
+  "dataset\\sample_19.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "landscape",
+      "water",
+      "bright"
+    ],
+    "caption": "the sun setting over the ocean with rocks in the fore",
+    "filename": "sample_19.jpg"
+  },
+  "dataset\\sample_20.jpg": {
+    "category": "nature",
+    "tags": [
+      "outdoor",
+      "landscape",
+      "sky",
+      "bright"
+    ],
+    "caption": "a view of the aegean sea at sunset",
+    "filename": "sample_20.jpg"
+  },
+  "dataset\\uploaded_13bee571.jpeg": {
+    "category": "nature",
+    "tags": [
+      "portrait",
+      "bright"
+    ],
+    "caption": "a tall tower with a clock on top of it",
+    "filename": "uploaded_13bee571.jpeg"
+  },
+  "dataset\\uploaded_d1cce30e.jpg": {
+    "original_name": "sample_01.jpg",
+    "caption": "a view of bryce ' s point, bryce ' s point, bryce ' s point, bryce ' s point, bryce ' s point, bryce ' bryce ' bryce ' bryce ' bryce ' bryce ' bryce ' bryce ' bryce ' bryce ' bryce",
+    "category": "general",
+    "tags": [
+      "landscape",
+      "medium"
+    ],
+    "keywords": [
+      "landscape",
+      "bryce",
+      "view",
+      "point",
+      "neutral"
+    ],
+    "colors": [],
+    "brightness": "medium",
+    "size_category": "small",
+    "aspect_ratio": "landscape",
+    "complexity": "complex",
+    "scene_type": "landscape",
+    "objects": [],
+    "activities": [],
+    "location_type": "unknown",
+    "time_of_day": "unknown",
+    "weather": "unknown",
+    "mood": "neutral",
+    "upload_source": "user_interface"
+  },
+  "dataset\\uploaded_da684356.png": {
+    "original_name": "b0FwJOyobV6NnXq4XV6y--Iohrc.png",
+    "caption": "a black and white image of a dog",
+    "category": "animals",
+    "tags": [
+      "square",
+      "white",
+      "black",
+      "dog",
+      "medium"
+    ],
+    "keywords": [
+      "general",
+      "image",
+      "white",
+      "neutral",
+      "black",
+      "dog"
+    ],
+    "colors": [
+      "black"
+    ],
+    "brightness": "medium",
+    "size_category": "small",
+    "aspect_ratio": "square",
+    "complexity": "simple",
+    "scene_type": "general",
+    "objects": [
+      "dog"
+    ],
+    "activities": [],
+    "location_type": "unknown",
+    "time_of_day": "unknown",
+    "weather": "unknown",
+    "mood": "neutral",
+    "upload_source": "user_interface"
+  }
+}
